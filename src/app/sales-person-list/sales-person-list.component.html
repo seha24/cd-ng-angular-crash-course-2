@@ -1,0 +1,18 @@
+<table border="1">
+  <thead>
+    <tr>
+      <th>first name</th>
+      <th>last name</th>
+      <th>email</th>
+      <th>sales volume</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let salePerson of salesPersonList">
+      <td>{{ salePerson.firstName }}</td>
+      <td>{{ salePerson.lastName }}</td>
+      <td>{{ salePerson.email }}</td>
+      <td>{{ salePerson.salesVolume }}</td>
+    </tr>
+  </tbody>
+</table>
