@@ -5,6 +5,7 @@
       <th>last name</th>
       <th>email</th>
       <th>sales volume</th>
+      <th>met quota?</th>
     </tr>
   </thead>
   <tbody>
@@ -12,7 +13,12 @@
       <td>{{ salePerson.firstName }}</td>
       <td>{{ salePerson.lastName }}</td>
       <td>{{ salePerson.email }}</td>
-      <td>{{ salePerson.salesVolume }}</td>
+      <td>{{ salePerson.salesVolume | currency: "EUR" }}</td>
+
+      <td>
+        <div *ngIf="salePerson.salesVolume >= 60000; else elseBlock1">Yes</div>
+        <ng-template #elseBlock1>No</ng-template>
+      </td>
     </tr>
   </tbody>
 </table>
